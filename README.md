@@ -50,3 +50,9 @@ harbor-manage auth-status
   - **Harbor**: Available via LAN, Tailscale network, and optionally public internet (port 443)
   - **Rancher GUI**: Available via LAN and optionally public internet via Tailscale Funnel (port 8443)
   - **APISIX Dashboard**: Available locally and optionally public internet via Tailscale Funnel (port 9000)
+
+## License
+
+Original work in this repository is licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+Third-party materials and files with separate license notices retain their own terms.
